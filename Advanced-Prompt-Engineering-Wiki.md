@@ -1,4 +1,4 @@
-## 📘 Guide Content
+## Guide Content
 
 # 📦Odiambo Guide on Prompt Engineering
 
