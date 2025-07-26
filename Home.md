@@ -124,7 +124,8 @@ CMD ["odipie"]
 </ul>
 <p>This structured approach helps ensure predictable, schema-compliant outputs by tight coupling task framing with model input.
 There is a lot of talk about 'hallucinations' and not much talk, outside of academics, about what is really going on with the models and what the user's behavior is during the full interaction.</p>
-<p>One thing is for sure, good output comes from proper scoping, context use [Context engineering is a marketing phrase. It goes without saying that adding context to a question or research inquiry will return a better result than utter nonsense ending with a question mark.] and the use of templates help reduce output errors. Good model development, tool integration, RAG, and long-term memory reduce model drift and help with downstream validation success. 
+<p>One thing is for sure, good output comes from proper scoping, context use [Context engineering is a marketing phrase. It goes without saying that adding context to a question or research inquiry will return a better result than utter nonsense ending with a question mark.] and the use of templates help reduce output errors.</p>
+<p>Good model development, tool integration, RAG, and long-term memory reduce model drift and help with downstream validation success. We get into deep architecture later.</p>
 <hr>
 <h2>6. Advantages of MCP &amp; LLMs + Python Pipeline</h2>
 
