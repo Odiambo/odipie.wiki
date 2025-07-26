@@ -126,6 +126,14 @@ CMD ["odipie"]
 There is a lot of talk about 'hallucinations' and not much talk, outside of academics, about what is really going on with the models and what the user's behavior is during the full interaction.</p>
 <p>One thing is for sure, good output comes from proper scoping, context use [Context engineering is a marketing phrase. It goes without saying that adding context to a question or research inquiry will return a better result than utter nonsense ending with a question mark.] and the use of templates help reduce output errors.</p>
 <p>Good model development, tool integration, RAG, and long-term memory reduce model drift and help with downstream validation success. We get into deep architecture later.</p>
+<h3>Upcoming projects and template pipelines:</h3>
+<ul> 
+   <li>Tool schema and contract development</li>
+   <li>Add multi-turn protocols for task requiring retries or planning</li>
+   <li>Integrate MCP monitoring, validation logs, and encryption</li>
+   <li>adversarial stress testing</li>
+</ul>
+
 <hr>
 <h2>6. Advantages of MCP &amp; LLMs + Python Pipeline</h2>
 
