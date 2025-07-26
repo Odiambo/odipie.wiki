@@ -131,7 +131,7 @@ There is a lot of talk about 'hallucinations' and not much talk, outside of acad
    <li>Tool schema and contract development</li>
    <li>Add multi-turn protocols for task requiring retries or planning</li>
    <li>Integrate MCP monitoring, validation logs, and encryption</li>
-   <li>adversarial stress testing</li>
+   <li>Adversarial stress testing</li>
 </ul>
 
 <hr>
