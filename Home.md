@@ -33,7 +33,7 @@
 <p>Streamlined monitoring and error handling</p>
 </li>
 </ul>
-<p>In essence, odipie uses MCP to turn generative AI into something composable and production-friendly—without giving up on flexibility or developer ergonomics.</p>
+<p>In essence, odipie uses MCP to turn generative AI into something composable and production-friendly without giving up on flexibility or developer ergonomics.</p>
 <hr>
 <h2>2. Python Environment Setup &amp; Poetry Workflow</h2>
 <ol>
