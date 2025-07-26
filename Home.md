@@ -2,7 +2,9 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Odipie Wiki</h1>
 <p>Welcome to the official odipie Wiki — your guide to building scalable, modular, and production-ready AI systems with Python and large language models (LLMs). This documentation is designed for developers, researchers, and engineers who want to harness the power of generative AI through a structured, maintainable, and extensible architecture.</p>
-<p>odipie combines modern development best practices with the flexibility of Python and the intelligence of LLMs, enabling the rapid prototyping and deployment of intelligent systems. Whether you're orchestrating model prompts, integrating external tools, or preparing containers for production, this guide walks you through each layer of the stack: from environment setup and code quality to model interaction patterns and deployment strategies.</p>
+<p>Odipie combines modern development best practices with the flexibility of Python and the intelligence of LLMs, enabling the rapid prototyping and deployment of intelligent systems. Whether you're orchestrating model prompts, integrating external tools, or preparing containers for production, this guide walks you through each layer of the stack: from environment setup and code quality to model interaction patterns and deployment strategies.</p>
+<p>Research and training pipelines are easily maintained in Jupyter Notebooks. This is a good tool for folks new to the building side of AI.  
+
 <p>Explore how odipie implements the Model–Context–Protocol (MCP) pattern to separate responsibilities, reduce coupling, and empower developers to scale AI capabilities with confidence.</p>
 <h2>1. Model–Context–Protocol (MCP) Overview</h2>
 <p>odipie adopts the <strong>Model–Context–Protocol (MCP)</strong> architectural pattern to ensure clean separation of concerns, maximize reusability, and support modular scaling in LLM-powered systems.</p>
@@ -108,7 +110,7 @@ CMD ["odipie"]
 <p>These practices ensure readable, maintainable, and scalable code.</p>
 <hr>
 <h2>5. LLM Capabilities and Tool Integration</h2>
-<p>Showcase odipie’s use of LLMs alongside tools:</p>
+<p>Use of LLMs alongside tools:</p>
 <ul>
 <li>
 <p><strong>Structured prompts</strong>: Prompt templates encapsulate context and required schema.</p>
@@ -120,7 +122,9 @@ CMD ["odipie"]
 <p><strong>Validation loops</strong>: After NLP output, parse and validate results before proceeding.</p>
 </li>
 </ul>
-<p>This lets odipie approximate tool-augmented LLMs like OpenAI function calling and provide resilient responses.</p>
+<p>This structured approach helps ensure predictable, schema-compliant outputs by tight coupling task framing with model input.
+There is a lot of talk about 'hallucinations' and not much talk, outside of academics, about what is really going on with the models and what the user's behavior is during the full interaction.</p>
+<p>One thing is for sure, good output comes from proper scoping, context use [Context engineering is a marketing phrase. It goes without saying that adding context to a question or research inquiry will return a better result than utter nonsense ending with a question mark.] and the use of templates help reduce output errors. Good model development, tool integration, RAG, and long-term memory reduce model drift and help with downstream validation success. 
 <hr>
 <h2>6. Advantages of MCP &amp; LLMs + Python Pipeline</h2>
 
