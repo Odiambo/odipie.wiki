@@ -24,3 +24,21 @@ Ability: *Can the model compute the right answer reliably?*
 Most real-world AI failures in 2024–2025 stem from system architecture, integration, data, governance, and workflow misalignment, rather than from deficiencies in the underlying foundation models themselves.
 
 **A field note:** Most client and prospects are failing to implement correctly or correctly use the output. 
+
+### Top Three Critiques as of Jan 2026
+
+There are many persistent critiques of large language models (LLMs) that reflect their 2020–2022-era limitations rather than their current operational reality. While these critiques were once correct, they no longer describe how modern AI systems are designed or deployed. This may be a consequence of early certifications and outdated LLM/prompt engineering curricula.
+
+You have to filter out two loud but equally misleading narratives: the overnight “AI evangelist” who insists models are basically magic, and the LinkedIn/X “skeptic influencer” who insists nothing has improved since the “next-word prediction” memes went viral. The truth is more interesting: the field has shifted from arguing about whether models “reason” to engineering systems that reliably separate probabilistic generation from deterministic checking, execution, and enforcement—because that is where real-world correctness is won or lost.
+
+Common claims I see circulate repeatedly on LinkedIn and X: “LLMs can’t do math,” “they’re just autocomplete trained on Reddit,” “hallucinations make them unusable,” and “image models can’t even count fingers.” These claims often conflate two different things: (1) what a base model can do in isolation, and (2) what modern AI systems do in production with tools, verifiers, and evaluation harnesses.
+
+On “trained on human knowledge vs. computational logic,” the critique is mildly correct about how LLMs learn (statistical learning from large corpora) but wrong in the implied conclusion that they lack computational rigor. Current practice emphasizes inference-time methods, best-of-N sampling, rejection sampling with verifiers, self-consistency, and search over solution paths to increase reliability without pretending the raw model is deterministic. This is a research-visible trend, oppose to marketing.
+
+On “LLMs are terrible at math,” the practical update is architectural: strong systems treat the LLM as the planner/translator and push calculation and proof obligations into deterministic backends (symbolic solvers, code execution, formal systems) with verification signals. The direction of research literature is explicit about formal methods and verifiable rewards as the path to durable gains in mathematical reliability. 
+
+That said, it is also now well documented that “LLM-as-its-own-verifier” can fail; naïve self-correction can degrade outcomes, which is why serious stacks use structured verifiers, multiple checks, or domain-grounded validators rather than vibes-based “double check your work.”
+
+On “image models can’t count fingers,” this critique became a meme because it was visible and frequent in early diffusion outputs. The update is not that generative vision is “solved,” but that research and systems have moved toward hybrid diffusion/transformer designs and stronger spatial/structural constraints (including synthetic data where appropriate). The broader image-generation literature reflects this steady march: better architectures, better supervision, and better evaluation reducing classic artifact patterns even if edge cases persist.
+
+
