@@ -25,7 +25,7 @@ Most real-world AI failures in 2024–2025 stem from system architecture, integr
 
 **A field note:** Most client and prospects are failing to implement correctly or correctly use the output. 
 
-### Top Three Critiques as of Jan 2026
+### Top LLM/AI Critiques as of Jan 2026
 
 There are many persistent critiques of large language models (LLMs) that reflect their 2020–2022-era limitations rather than their current operational reality. While these critiques were once correct, they no longer describe how modern AI systems are designed or deployed. This may be a consequence of early certifications and outdated LLM/prompt engineering curricula.
 
@@ -40,5 +40,10 @@ On “LLMs are terrible at math,” the practical update is architectural: stron
 That said, it is also now well documented that “LLM-as-its-own-verifier” can fail; naïve self-correction can degrade outcomes, which is why serious stacks use structured verifiers, multiple checks, or domain-grounded validators rather than vibes-based “double check your work.”
 
 On “image models can’t count fingers,” this critique became a meme because it was visible and frequent in early diffusion outputs. The update is not that generative vision is “solved,” but that research and systems have moved toward hybrid diffusion/transformer designs and stronger spatial/structural constraints (including synthetic data where appropriate). The broader image-generation literature reflects this steady march: better architectures, better supervision, and better evaluation reducing classic artifact patterns even if edge cases persist.
+
+The top hype, "hallucinations", is bothersome semantically, but even if I gave in to the misuse of the word the overnight gurus still haven't learned the science behind their own claim. LLM hallucinations dominate headlines, but research shows they are amplified—often created—by misuse of architecture
+
+Studies on Retrieval‑Augmented Generation (RAG) reveal that hallucinations often arise from poor retrieval quality, stale embeddings, missing citation enforcement, or lack of confidence gating, even when models themselves perform well. Microsoft’s 2025 enterprise guidance explicitly frames hallucination control as a system‑level responsibility involving data curation, retrieval design, reranking, prompting constraints, and monitoring—not simply “better models”. 
+ANd, there's this complicated solution to hallucination prevention called semantic-entropy and confabulation detection. I send you to the experts on this: [Detecting Hallucinations in LLMs...](https://www.nature.com/articles/s41586-024-07421-0.pdf)
 
 
