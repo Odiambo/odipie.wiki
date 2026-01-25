@@ -46,4 +46,7 @@ The top hype, "hallucinations", is bothersome semantically, but even if I gave i
 Studies on Retrieval‑Augmented Generation (RAG) reveal that hallucinations often arise from poor retrieval quality, stale embeddings, missing citation enforcement, or lack of confidence gating, even when models themselves perform well. Microsoft’s 2025 enterprise guidance explicitly frames hallucination control as a system‑level responsibility involving data curation, retrieval design, reranking, prompting constraints, and monitoring—not simply “better models”. 
 ANd, there's this complicated solution to hallucination prevention called semantic-entropy and confabulation detection. I send you to the experts on this: [Detecting Hallucinations in LLMs...](https://www.nature.com/articles/s41586-024-07421-0.pdf)
 
+In consumer or viral incidents (e.g., incorrect legal citations, health advice errors), failures may appear model‑centric. However, post‑analysis typically reveals users lack of disclaimers, no output validation, and poor domain gating (and escalation paths). While these may be deployment and architectural lapses, they are frequently mislabeled as “bad models” in public discourse. 
+
+The competence of models has advanced faster than the institutional and general consumer ability to design, constrain, and operationalize AI systems.
 
