@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Odipie Wiki</h1>
-<p>Welcome to the official odipie Wiki — your guide to building scalable, modular, and production-ready AI systems with Python and large language models (LLMs). This documentation is designed for developers, researchers, and engineers who want to harness the power of generative AI through a structured, maintainable, and extensible architecture.</p>
+<p>Welcome to the official odipie Wiki, your guide to building scalable, modular, and production-ready AI systems with Python and large language models (LLMs). This documentation is designed for developers, researchers, and engineers who want to harness the power of generative AI through a structured, maintainable, and extensible architecture.</p>
 <p>Odipie combines modern development best practices with the flexibility of Python and the intelligence of LLMs, enabling the rapid prototyping and deployment of intelligent systems. Whether you're orchestrating model prompts, integrating external tools, or preparing containers for production, this guide walks you through each layer of the stack: from environment setup and code quality to model interaction patterns and deployment strategies.</p>
 <p>Research and training pipelines are easily maintained in Jupyter Notebooks. This is a good tool for folks new to the building side of AI.  
 
@@ -55,10 +55,10 @@ poetry shell
 <p><strong>Running tasks</strong>:</p>
 <ul>
 <li>
-<p><code inline="">poetry run python -m odipie</code> — launch core module</p>
+<p><code inline="">poetry run python -m odipie</code> launch core module</p>
 </li>
 <li>
-<p><code inline="">poetry run pytest</code> — run tests</p>
+<p><code inline="">poetry run pytest</code> run tests</p>
 </li>
 </ul>
 </li>
