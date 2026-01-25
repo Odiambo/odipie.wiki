@@ -139,14 +139,14 @@ There is a lot of talk about 'hallucinations' and not much talk, outside of acad
 
 Advantage | Description
 -- | --
-Modular design | Each MCP component is testable and swappable—ideal for specialization.
+Modular design | Each MCP component is testable and swappable, ideal for specialization.
 Dynamic behavior | Protocols can enforce retries, fallback, and chain call logic.
 Observability | Easily log context and prompts for traceability or auditing.
 Tool orchestration | Seamlessly bridge LLMs with Python utilities and 3rd-party APIs.
 Evolving automation | As models improve, only model layer changes—context & protocol stay stable.
 
 
-<p>Using Python as the “glue” language empowers complex interactions—LLMs as brain, Python as hands—to automate workflows, make decisions, and generate outputs dynamically.</p>
+<p>Using Python as the “common” language allows complex interactions, LLMs as brain, Python as hands, to automate workflows, make decisions, and generate outputs dynamically and simplified.</p>
 <hr>
 <h2>✅ Quick Start</h2>
 <pre><code class="language-bash">git clone https://github.com/Odiambo/odipie.git
