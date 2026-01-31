@@ -106,9 +106,12 @@ CMD ["odipie"]
 <li>
 <p><strong>Docs</strong>: Use doctrings in Google or NumPy style; generate docs with Sphinx or MkDocs as needed.</p>
 </li>
+<li>
+<p><strong>Lazy loading and other CI and edge ergonomics</strong>:
+[Odiapie in Comparison](https://github.com/odiambo/odipie)
+</li>
 </ul>
-<p>These practices ensure readable, maintainable, and scalable code.</p>
-<hr>
+
 <h2>5. LLM Capabilities and Tool Integration</h2>
 <p>Use of LLMs alongside tools:</p>
 <ul>
