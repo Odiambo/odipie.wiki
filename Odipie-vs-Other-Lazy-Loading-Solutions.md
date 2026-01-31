@@ -96,6 +96,7 @@ def __getattr__(name: str):
 
 **Best For:** ✅ **Multi-framework ML applications, CLIs, APIs, notebooks**
 
+<p>We are impoving loading (or, lazy-loading) relative to full module loading (__init__.py). Here we are reducing import-time cost and memory footprint for the actual packaged being called. So, your package import behaves like a pay-as-you-go: you only import TensorFlow, Pytorch, or whatever opnly if the a code path touches it.</p> 
 ---
 
 ### **3. Memory-Mapped Weights / mmap**
