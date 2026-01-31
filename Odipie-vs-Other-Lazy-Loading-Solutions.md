@@ -391,7 +391,7 @@ class FastMLService:
 
 **Result:**
 - ⚡ <0.1s application startup
-- 📉 95% memory reduction (initial)
+- 📉 ~95% initial memory reduction
 - 🚀 Horizontal scaling with fast workers
 - 💾 Efficient large model handling
 
@@ -414,8 +414,8 @@ class FastMLService:
 **Odipie's core strength:** Eliminates the library import bottleneck with zero runtime penalty and excellent developer experience.
 
 **Performance Summary:**
-- 96-99% faster startup
-- 95-98% memory reduction (initial)
+- ~95faster startup
+- ~95 memory reduction (initial)
 - Zero overhead after first use
 - Full IDE support and debugging tools
 
