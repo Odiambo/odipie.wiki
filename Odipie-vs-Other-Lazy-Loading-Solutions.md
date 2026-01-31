@@ -1,6 +1,6 @@
 # Odipie vs Other Lazy Loading Solutions: High Level Comparison
 
-## Executive Summary
+## Summary
 Modern Python ML projects frequently face heavy startup times, large memory footprints, and many optional/conditional dependencies (models, tokenizers, accelerators). Lazy loading defers resource-heavy operations until actually needed, improving responsiveness and resource use.
 
 Lazy loading means postponing imports, model weight deserialization, or other expensive initialization until first use. In ML this enables faster CLI/interactive startup, reduced memory pressure on multi-model servers, on-demand model activation for A/B testing, and incremental loading for edge or serverless environments.
