@@ -1,6 +1,6 @@
 ## Guide Content
 
-# 📦Odiambo Guide on Prompt Engineering
+# 📦Odiambo Guide on Context Engineering
 
 ## Understanding Output Configuration and Model Interfaces
 
