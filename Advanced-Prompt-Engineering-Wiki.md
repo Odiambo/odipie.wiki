@@ -1,6 +1,16 @@
+
+
 ## Guide Content
 
 # 📦Odiambo Guide on Prompt Ideation & Context Engineering
+
+<div align="center'>
+
+![git.hub](https://img.shields.io/badge/Odiambo-navy)
+![Version](https://img.shields.io/badge/version-3.12.0-blue)
+![Documentation](https://img.shields.io/badge/Context-Engineering-guide-gold)
+
+</div>
 
 ## Understanding Output Configuration and Model Interfaces
 
