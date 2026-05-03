@@ -6,9 +6,9 @@
 
 <div align="center'>
 
-![git.hub](https://img.shields.io/badge/Odiambo-navy)
+![git.hub](https://img.shields.io/badge/Instructor-Odiambo-navy)
 ![Version](https://img.shields.io/badge/version-3.12.0-blue)
-![Documentation](https://img.shields.io/badge/Context-Engineering-guide-gold)
+![Documentation](https://img.shields.io/badge/ContextEngineering-Guide-gold)
 
 </div>
 
