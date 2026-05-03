@@ -4,13 +4,10 @@
 
 # 📦Odiambo Guide on Prompt Ideation & Context Engineering
 
-<div align="center'>
-
-![Version](https://img.shields.io/badge/version-3.12.0-blue)
 ![Documentation](https://img.shields.io/badge/ContextEngineering-Guide-gold)
+![Artificial Intelligence](https://img.shields.io/badge/AI_repo-odipie-purple)
+![Prompt Engineering](https://img.shields.io/badge/prompt-ideation-yellow)
 ![git.hub](https://img.shields.io/static/v1?label=&message=Odiambo&color=navy)
-
-</div>
 
 ## Understanding Output Configuration and Model Interfaces
 
