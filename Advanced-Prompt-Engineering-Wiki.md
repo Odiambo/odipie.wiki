@@ -1,5 +1,6 @@
 
 
+This GitHub Wiki page provides a comprehensive overview of advanced prompt engineering techniques, output configuration, and structured data generation using LLMs. It is based on the `odipie` repository's guide and is intended for developers, AI practitioners, and technical teams.
 ## Guide Content
 
 # 📦Odiambo Guide on Prompt Ideation & Context Engineering
