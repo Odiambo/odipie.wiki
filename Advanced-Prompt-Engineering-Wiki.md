@@ -321,6 +321,68 @@ Along with parsing the context window LLMs must:
 * Integrated Generation-Verification UX Pipelines
 * Operational Enhancements and Safeguards
 
+### Strategic Prompting for Long-Context LLMs:
+
+As LLM context windows expand into the millions of tokens, a phenomenon known as "Lost in the Middle" [(RULER benchmark)](https://llm-stats.com/benchmarks/ruler) often degrades performance. While a model may technically "read" your entire document, its attention is mathematically biased toward the beginning (Primacy) and the end (Recency) of the prompt.
+
+🔹**Use the following techniques to improve high-fidelity retrieval and reasoning across the entire context window.**
+
+**1.** Context Priming (The "Retrieval Force")
+Models sometimes fail to find information because they default to a creative or general-knowledge mode rather than a strict retrieval mode.
+
+🟩Technique: Pre-fill the assistant’s response to anchor it in the provided data.
+
+⚙️The Prompt: End your prompt with a specific introductory phrase for the model to complete.
+
+**Example:**
+> ...Use the legal archives above to answer.
+
+> Assistant: Based on a close reading of the provided archives, the specific evidence requested is:"..."
+
+---
+
+**2.** The "Sandwich" Ranking Strategy
+If you are injecting multiple document chunks (via RAG or manual copy-paste), the order in which you place them is critical.
+
+🟩Technique: Order your data chunks based on their relevance score in a "U-shape" rather than a linear list.
+
+Place the most relevant chunk at the very top of the prompt.
+
+Place the second most relevant chunk at the very bottom, right before the instructions.
+
+Place all supporting/background information (this is noise to the ***attention*** of the mmodel) in the middle.
+
+---
+
+**3**. Recency Anchoring
+Instructions placed at the beginning of a 200,000-token prompt are often "diluted" by the time the model reaches the generation trigger.
+
+🟩Technique: Repeat core constraints and the final question at the absolute end of the prompt.
+
+Structure:
+
+ 1. System Instructions
+
+ 2. Massive Context Data (The so-called Haystack)
+
+ 3. The Anchor: "Reminder: You are acting as a Security Auditor. Answer the question [X] using only the 'Vulnerability Report' section found in the data above."
+
+---
+
+**4.** Forced Evidence Extraction (Chain-of-Verification)
+To prevent the model from skimming the middle, force it to move relevant data into its active output window before synthesizing an answer.
+
+🟩Technique: Use a two-step extraction instruction.
+
+⚙️The Prompt: "First, scan the entire document and extract every verbatim quote related to [Topic]. List them as bullet points. Second, once the list is complete, provide your final analysis based only on those extracted quotes."
+
+---
+| Technique | Recall Impact | Best Use Case |
+|-----------|---------------|---------------|
+| Priming | +40-60% | "Needle in a Haystack" (finding one specific fact) |
+| Sandwiching | +20-30% | Multi-document comparison and RAG workflows |
+| Anchoring | High Consistency | Complex instruction following (e.g., specific JSON output) |
+| Extraction | Hallucination Reduction | Technical auditing and legal synthesis |
 
 ---
 
