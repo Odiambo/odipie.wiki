@@ -402,13 +402,14 @@ To prevent the model from skimming the middle, force it to move relevant data in
 | **Context Window** | This is the abstract limit of tokens (words, characters, or parts of words) that the transformer architecture can process during a single inference pass. This limit includes both the user's input (prompt, documents, previous messages) and the model's output. |
 | **Context Engineering** | Strategically selecting and formatting context to optimize LLM output. |
  **Inference** | The process of a trained model using the learned information to generate an output from new input | 
+| **JSON-LD** | A JSON format for linked data, enhancing semantic clarity. |
 | **Prompt Engineering** | Crafting inputs to guide LLM behavior effectively. |
-| **Model Context Protocol (MCP)** | Agentic protocal providing a universal, open standard that allows AI models to connect seamlessly to external data and tools without requiring a custom API integration for every new service. Think of your laptop on WiFi with a USB plugged in and a raspberry Pi plugged in with a USB-C. |
+| **Model Context Protocol (MCP)** | Agentic protocol providing a universal, open standard that allows AI models to connect seamlessly to external data and tools without requiring a custom API integration for every new service. Think of your laptop on WiFi with a USB plugged in and a raspberry Pi plugged in with a USB-C. |
 | **Multi-Component Prompt** | A prompt composed of multiple structured parts (e.g., system + user + function). |
 | **LLM Learning** | The process by which LLMs adapt or respond based on training data and prompt structure. |
+| **RAG (Retrieval-Augmented Generation)** | Combines LLMs with external data retrieval for more accurate responses. RAG helps lower model/agent mistakes and improves organizational tasking|
 | **ReAct** | A prompting framework combining reasoning and action steps. |
-| **JSON-LD** | A JSON format for linked data, enhancing semantic clarity. |
-| **RAG (Retrieval-Augmented Generation)** | Combines LLMs with external data retrieval for more accurate responses. |
+| **Reinforcement Learning from Human Feedback** | Traing method that was used to evaluate AI outputs, those scores are used to train the model accurate and usable responses. 
 | **Token** | This is the fundamental unit of data processed by models. This can be a word, subword, punctuation, or character. 
 | **ToT (Tree of Thoughts)** | A method for exploring multiple reasoning paths before selecting the best. |
 | **Transformer** | The nueral network architecture behind modern LLMs (as of 2026), built around attention mechanisms. |
