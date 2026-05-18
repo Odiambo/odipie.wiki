@@ -176,6 +176,9 @@ docker run --rm odipie:latest --help
 <li>
 <p><strong>Metrics</strong>: Include usage tracking and performance metrics for protocol paths.</p>
 </li>
+<li>
+<p><strong>Open Source AI Frameworks</strong>: OpenClaw (the "gateway" model) and Hermes (the self-improving model).</p>
+</li>
 </ul>
 <hr>
 <p>Overall, odipie emphasizes human-centered code structure, clean environment management, and intelligent orchestration of LLMs and tools. It can be used as a springboard for scalable, tool-driven AI workflows with Python at the core.</p></body></html><!--EndFragment-->
