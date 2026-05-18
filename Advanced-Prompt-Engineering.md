@@ -403,13 +403,15 @@ To prevent the model from skimming the middle, force it to move relevant data in
 | **Context Engineering** | Strategically selecting and formatting context to optimize LLM output. |
  **Inference** | The process of a trained model using the learned information to generate an output from new input | 
 | **JSON-LD** | A JSON format for linked data, enhancing semantic clarity. |
-| **Prompt Engineering** | Crafting inputs to guide LLM behavior effectively. |
+| **LLM Learning** | The process by which LLMs adapt or respond based on training data and prompt structure. |
 | **Model Context Protocol (MCP)** | Agentic protocol providing a universal, open standard that allows AI models to connect seamlessly to external data and tools without requiring a custom API integration for every new service. Think of your laptop on WiFi with a USB plugged in and a raspberry Pi plugged in with a USB-C. |
 | **Multi-Component Prompt** | A prompt composed of multiple structured parts (e.g., system + user + function). |
-| **LLM Learning** | The process by which LLMs adapt or respond based on training data and prompt structure. |
+| **NeMo** | NVIDIA's end-to-end platform for developing custom generated AI. |
+| **Prompt Engineering** | Crafting inputs to guide LLM behavior effectively. |
 | **RAG (Retrieval-Augmented Generation)** | Combines LLMs with external data retrieval for more accurate responses. RAG helps lower model/agent mistakes and improves organizational tasking|
 | **ReAct** | A prompting framework combining reasoning and action steps. |
 | **Reinforcement Learning from Human Feedback** | Traing method that was used to evaluate AI outputs, those scores are used to train the model accurate and usable responses. 
+| **TensorRT** | NVIDIA TensorRT is an ecosystem of APIs for high performance deep learning inference. |
 | **Token** | This is the fundamental unit of data processed by models. This can be a word, subword, punctuation, or character. 
 | **ToT (Tree of Thoughts)** | A method for exploring multiple reasoning paths before selecting the best. |
 | **Transformer** | The nueral network architecture behind modern LLMs (as of 2026), built around attention mechanisms. |
