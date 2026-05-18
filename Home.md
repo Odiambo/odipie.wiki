@@ -178,6 +178,6 @@ docker run --rm odipie:latest --help
 </li>
 </ul>
 <hr>
-<p>Overall, odipie emphasizes human-centered code structure, clean environment management, and intelligent orchestration of LLMs and tools. It’s a powerful springboard for scalable, tool-driven AI workflows with Python at the core.</p></body></html><!--EndFragment-->
+<p>Overall, odipie emphasizes human-centered code structure, clean environment management, and intelligent orchestration of LLMs and tools. It can be used as a springboard for scalable, tool-driven AI workflows with Python at the core.</p></body></html><!--EndFragment-->
 </body>
 </html>
