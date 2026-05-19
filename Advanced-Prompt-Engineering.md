@@ -394,7 +394,7 @@ To prevent the model from skimming the middle, force it to move relevant data in
 
 ---
 
-## 📚 Glossary
+## 📚 AI Terminology 
 
 | Term | Definition |
 |------|------------|
