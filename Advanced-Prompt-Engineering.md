@@ -401,6 +401,7 @@ To prevent the model from skimming the middle, force it to move relevant data in
 | **Attention** | The mechanism that allows a model to weigh which input matter most at each step. |
 | **Context Window** | This is the abstract limit of tokens (words, characters, or parts of words) that the transformer architecture can process during a single inference pass. This limit includes both the user's input (prompt, documents, previous messages) and the model's output. |
 | **Context Engineering** | Strategically selecting and formatting context to optimize LLM output. |
+| **Embeddings** | Representations that measure the relatedness of text strings and are units for search, clustering, recommendations, and classification. |
  **Inference** | The process of a trained model using the learned information to generate an output from new input | 
 | **JSON-LD** | A JSON format for linked data, enhancing semantic clarity. |
 | **LLM Learning** | The process by which LLMs adapt or respond based on training data and prompt structure. |
