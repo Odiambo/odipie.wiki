@@ -404,9 +404,11 @@ To prevent the model from skimming the middle, force it to move relevant data in
  **Inference** | The process of a trained model using the learned information to generate an output from new input | 
 | **JSON-LD** | A JSON format for linked data, enhancing semantic clarity. |
 | **LLM Learning** | The process by which LLMs adapt or respond based on training data and prompt structure. |
+| **LoRa** | Low-Rank Adaptation: Approximating weight changes using low-rank matrices, so you only train these small paired matrices instead of the underlying model. [Hu et.al](https://arxiv.org/pdf/2106.09685)
 | **Model Context Protocol (MCP)** | Agentic protocol providing a universal, open standard that allows AI models to connect seamlessly to external data and tools without requiring a custom API integration for every new service. Think of your laptop on WiFi with a USB plugged in and a raspberry Pi plugged in with a USB-C. |
 | **Multi-Component Prompt** | A prompt composed of multiple structured parts (e.g., system + user + function). |
 | **NeMo** | NVIDIA's end-to-end platform for developing custom generated AI. |
+| **Parameter-Efficient Fine Tuning** | Techniques for 'freezing' most of the base model weights and training only a small number of added or selected parameters. This leads to lower inference, latency, higher training throughput, and significant reductions in GPU compute. |
 | **Prompt Engineering** | Crafting inputs to guide LLM behavior effectively. |
 | **RAG (Retrieval-Augmented Generation)** | Combines LLMs with external data retrieval for more accurate responses. RAG helps lower model/agent mistakes and improves organizational tasking|
 | **ReAct** | A prompting framework combining reasoning and action steps. |
