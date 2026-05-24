@@ -417,4 +417,5 @@ To prevent the model from skimming the middle, force it to move relevant data in
 | **TensorRT** | NVIDIA TensorRT is an ecosystem of APIs for high performance deep learning inference. |
 | **Token** | This is the fundamental unit of data processed by models. This can be a word, subword, punctuation, or character. 
 | **ToT (Tree of Thoughts)** | A method for exploring multiple reasoning paths before selecting the best. |
-| **Transformer** | The nueral network architecture behind modern LLMs (as of 2026), built around attention mechanisms. |
+| **Transformer** | The neural network architecture behind modern LLMs (as of 2026), built around attention mechanisms. |
+| **Vector** | An array of numbers that represents inputs in a way a computer can compare mathematically. Models convert text, images, or audio into an array of high-dimensional numbers- a vector.
