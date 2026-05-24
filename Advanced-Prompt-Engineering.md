@@ -404,6 +404,7 @@ To prevent the model from skimming the middle, force it to move relevant data in
 | **Embeddings** | Representations that measure the relatedness of text strings and are units for search, clustering, recommendations, and classification. |
  **Inference** | The process of a trained model using the learned information to generate an output from new input | 
 | **JSON-LD** | A JSON format for linked data, enhancing semantic clarity. |
+| **Large Language Model (LLM)** | A Large Language Model (LLM) is a transformer‑based  [Vaswani et al.](https://arxiv.org/abs/1706.03762) AI model trained on massive volumes of text to probabilistically predict the next token in a sequence. LLMs have the ability to generate, summarize, classify, translate, answer questions, and reason over language-based inputs. For now (2026): LLMs don’t understand meaning the way humans do, their abilities emerge from learning statistical patterns in language. |
 | **LLM Learning** | The process by which LLMs adapt or respond based on training data and prompt structure. |
 | **LoRa** | Low-Rank Adaptation: Approximating weight changes using low-rank matrices, so you only train these small paired matrices instead of the underlying model. [Hu et.al](https://arxiv.org/pdf/2106.09685)
 | **Model Context Protocol (MCP)** | Agentic protocol providing a universal, open standard that allows AI models to connect seamlessly to external data and tools without requiring a custom API integration for every new service. Think of your laptop on WiFi with a USB plugged in and a raspberry Pi plugged in with a USB-C. |
@@ -417,5 +418,5 @@ To prevent the model from skimming the middle, force it to move relevant data in
 | **TensorRT** | NVIDIA TensorRT is an ecosystem of APIs for high performance deep learning inference. |
 | **Token** | This is the fundamental unit of data processed by models. This can be a word, subword, punctuation, or character. 
 | **ToT (Tree of Thoughts)** | A method for exploring multiple reasoning paths before selecting the best. |
-| **Transformer** | The neural network architecture behind modern LLMs (as of 2026), built around attention mechanisms. |
-| **Vector** | An array of numbers that represents inputs in a way a computer can compare mathematically. Models convert text, images, or audio into an array of high-dimensional numbers- a vector.
+| **Transformer** | The neural network architecture behind modern LLMs (as of 2026), built around attention mechanisms. See [Vaswani et al.](https://arxiv.org/abs/1706.03762) |
+| **Vector** | An array of numbers that represents inputs in a way a computer can compare mathematically. Models convert text, images, or audio into an array of high-dimensional numbers- a vector. |
