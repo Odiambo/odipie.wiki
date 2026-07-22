@@ -1,5 +1,3 @@
-# OdiPie: Engineering Persistence (Under Construction)
-
 ## Engineering Practices
 
 * [Context Engineering and Modern Prompting Strategies](Context-Engineering-and-Modern-Prompting-Strategies)
