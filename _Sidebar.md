@@ -1,4 +1,4 @@
-# OdiPie: Engineering Persistence 
+# OdiPie: Engineering Persistence (Under Construction)
 
 ## Engineering Practices
 
@@ -13,16 +13,11 @@
 ## Software Engineering
 
 * [Development Standards](Development-Standards)
-* [Git and Pull Request Workflow](Git-and-Pull-Request-Workflow)
-* [Testing Strategy](Testing-Strategy)
-* [Secure Coding Practices](Secure-Coding-Practices)
 
 ## Architecture
 
 * [System Architecture](System-Architecture)
-* [Cloud and Distributed Systems](Cloud-and-Distributed-Systems)
 * [Data Architecture](Data-Architecture)
-* [Security Architecture](Security-Architecture)
 
 ## Projects
 
