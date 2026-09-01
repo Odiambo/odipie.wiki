@@ -58,6 +58,26 @@ Web pages, retrieved documents, tickets, emails, tool output, and user-provided 
 
 Maintain a compact state record with the objective, decisions, completed checks, unresolved risks, exact next action, and links to authoritative artifacts. Summaries can omit constraints, so re-read the source artifact before irreversible or high-impact actions.
 
+Avoid recursive prose summarization and hierarchical compression or typed compaction.
+
+```
+Recursive conversation
+→ summary
+→ summary of summary
+→ summary of summary of summary
+```
+Typed compaction of raw data (describing how data is categorized during reduction)
+```
+RAW SESSION
+   │
+   ├── decisions ─────────► Decision Register
+   ├── evidence ──────────► Evidence Register
+   ├── unresolved work ───► Task Queue
+   ├── assumptions ───────► Assumption Register
+   ├── entities ──────────► Entity State
+   └── narrative ─────────► Optional session summary
+```
+
 ## Prompt patterns that transfer well
 
 ### Draft, critique, revise
